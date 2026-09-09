@@ -1,14 +1,13 @@
 name: Views
 type: plugin
 slug: views
-version: 1.3.3
+version: 1.3.4
 description: Simple View tracking and reporting
 icon: eye
 author:
   name: Trilby Media
   email: hello@trilby.media
 homepage: https://github.com/trilbymedia/grav-plugin-views
-demo: http://demo.yoursite.com
 keywords: grav, plugin, views
 bugs: https://github.com/trilbymedia/grav-plugin-views/issues
 docs: https://github.com/trilbymedia/grav-plugin-views/blob/develop/README.md
